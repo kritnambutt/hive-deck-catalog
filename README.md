@@ -21,7 +21,8 @@ The office fetches it in the background while the Marketplace is open, at most o
      in the skill's folder (`skills/video-generation`), with no `..`;
    - a server has a `command` (with `args` and `env`) or an `https://` `url`, not both.
 3. A preset lists needs by id: the skills and servers here, or tools the app knows how to install
-   (`ffmpeg`, `node`, `uv`, `blender`, `blender-addon`, `yt-dlp`, `mlx-video`, `wan22-5b`…).
+   (`ffmpeg`, `node`, `uv`, `blender`, `blender-addon`, `yt-dlp`, `mlx-video`, `wan22-5b`…)
+   A server may say what it costs in `size` ("uses Meshy credits"); one that costs money starts unticked in a preset (`"off": true`)..
    A tool takes code to install, so a new one comes with a release of the app first; until then an
    older app leaves it out of the preset.
 4. Copy the same `catalog.json` into the app (`internal/deps/catalog.json`) when you next change
